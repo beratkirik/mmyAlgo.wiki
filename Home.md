@@ -7,7 +7,7 @@ Proje Kurulumu
 *Parity trading 0.0.6 versiyonu kurularak myAlgo programı harici bir terminale bağlantı yapabilmiştir.
 **Parity Trading Kullanımı
 Kurulduktan sonra
-*Application Klasöründen "system" programı çalıştırılır
+* Application Klasöründen "system" programı çalıştırılır
 * Systeme fix bağlantısı yapılabilmesi için yine application klasöründen "fix" programı çalıştırılır.
 * Parity Fix programının Nasdaq Standartlarında TCP bağlantısı yapabilmesi için Parity Trading grubunun yazmış olduğu başka bir program olan Nassau kurularak application klasöründeki "gatewayTcp" programı çalıştırılır.
 
